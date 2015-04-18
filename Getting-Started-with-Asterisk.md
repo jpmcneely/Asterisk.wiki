@@ -12,4 +12,4 @@ To get the base software, perform the following steps:
 2. Run `apt-get install git`.
 3. Run `git clone https://github.com/jpmcneely/Asterisk.git`.
 4. Change to the Asterisk directory (`cd Asterisk`).
-5. Run `./get-pkgs.sh` to load all of the required build packages.
+5. Run `./get-pkgs.sh` to load the build packages, as well as some other components for later use.
