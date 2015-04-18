@@ -1,4 +1,4 @@
-### Welcome to the Ft Wayne Linux User Group Asterisk Wiki!
+### Welcome to the Ft Wayne LUG Asterisk Wiki!
 
 This build is based on Debian 7.  It is not difficult to use a different distro, but the details are left as an exercise for the reader.
 
