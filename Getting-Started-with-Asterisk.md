@@ -6,3 +6,5 @@ To begin, load up a machine (or VM) with the latest **Debian 7 amd64** OS.  When
 
 To get the base software, perform the following steps:
 
+1. Log in to the system as root (or su up from a regular user).
+2. Run `apt-get install git`.
