@@ -16,4 +16,4 @@ To get the base software, perform the following steps:
 
 Now we have the base environment to build our Asterisk PBX!
 
-There is also a get-optional-pkgs.sh script that will install additional pieces (like MySQL server, Apapche2, phpMyAdmin, etc).
+There is also a `get-optional-pkgs.sh` script that will install additional pieces (like MySQL server, Apapche2, phpMyAdmin, etc).
