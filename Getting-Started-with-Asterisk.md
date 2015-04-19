@@ -12,6 +12,8 @@ To get the base software, perform the following steps:
 2. Run `apt-get install git`.
 3. Run `git clone https://github.com/jpmcneely/Asterisk.git`.
 4. Change to the Asterisk directory (`cd Asterisk`).
-5. Run `./get-pkgs.sh` to load the build packages, as well as some other components for later use (Postfix, MySQL, Apache, etc).
+5. Run `./get-pkgs.sh` to load the build packages, as well as some other components for later use (MySQL client libs, curl, etc).
 
 Now we have the base environment to build our Asterisk PBX!
+
+There is also a get-optional-pkgs.sh script that will install additional pieces (like MySQL server, Apapche2, phpMyAdmin, etc).
